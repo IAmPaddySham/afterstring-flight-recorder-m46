@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Afterstring — Module 4.6 Flight Recorder (Bench-Certified With Named Known Limits; SB-6 Not Yet Signed)"
+type: software
+authors:
+  - family-names: Sham
+    given-names: Paddy
+version: 1.0.0
+date-released: "2026-12-19"
+repository-code: "https://github.com/IAmPaddySham/afterstring-flight-recorder-m46"
+license: Apache-2.0
+abstract: >-
+  The Afterstring Module 4.6 flight recorder, a hash-chained log of what the
+  Fail-Close Runtime Governor (Module 4.5) allowed or did not allow. This
+  release is a recorder-only bench certification with named known limits. On one
+  counted Mac bench run on 19 December 2026, all 36 real SIGKILL crash-kill runs
+  and the tamper, chain and durability checks listed in the records were met;
+  four checks ran PARTIAL. The integrated Module 4.5 + 4.6 test, including all
+  66 sealed held-back cases, waits on Module 4.5, which is not built yet. The
+  SB-6 sign-off block is not yet signed. This is not a combined Module 4.5 + 4.6
+  pass. Code is Apache-2.0; documents, records and journals are CC BY 4.0 (see
+  NOTICE).
+keywords:
+  - flight recorder
+  - audit log
+  - hash chain
+  - runtime governor
+  - fail-closed
+  - Afterstring
