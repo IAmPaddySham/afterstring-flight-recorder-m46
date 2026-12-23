@@ -1,5 +1,17 @@
 # Release manifest: Afterstring Module 4.6 Flight Recorder
 
+> **Status addendum — 23 December 2026 (updating dated 19 December 2026 release notes below)**
+>
+> The original 19 December 2026 text below is kept verbatim as dated history.
+>
+> References below to **"SB-6 not yet signed"** were superseded when Paddy Sham signed **SB-6 = 1** for Module 4.6 on **21 December 2026 at 6:59 AM PST**, anchored publicly in Paddy Sham's Module 4.5 release write-up: https://www.onebyzero.io/blog/module-45-fail-close-runtime-governor-gate-6-closed-an-earlier-yes-is-not-an-endless-one-let-it-stay-
+>
+> References below to **"The Governor is not built yet"** were superseded when **Module 4.5 Fail-Close Runtime Governor (v1.0.0)** completed Gate 6 (one blind counted run on 66/66 sealed cases, closed by Paddy Sham's Human Kernel `1/0` on 21 December 2026 at 3:16 PM PST) and was published at https://github.com/IAmPaddySham/afterstring-governor-m45 (commit `7ab4721f40fb29afcd41eb430dc7c70f7597891c`; X Article: https://x.com/i_am_Paddy_Sham/status/2135186389570580943).
+>
+> Neither Module 4.6 nor Module 4.5 claims independent verification, FAA/EASA approval, or DO-178C certification.
+
+---
+
 Every file in this repository except this manifest and `SHA256SUMS`, with its SHA-256. `SHA256SUMS` covers every file except itself, this manifest included. From the repository root, `sha256sum -c SHA256SUMS` (or `shasum -a 256 -c SHA256SUMS`) checks all of them.
 
 Status of this release: **Bench-Certified With Named Known Limits; SB-6 not yet signed.** Recorder-only bench certification; not a combined Module 4.5 + Module 4.6 pass.
